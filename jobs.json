@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "company": "Zed Industries",
+    "title": "Product Designer",
+    "category": "design",
+    "location": "Remote",
+    "locationType": "remote",
+    "region": "global",
+    "description": "Design role for high-quality code editor platform to serve as the user interface. Work on creating exceptional experiences for developers.",
+    "salary": null,
+    "url": "https://zed.dev/jobs"
+  },
+  {
+    "id": 2,
+    "company": "FetLife",
+    "title": "Senior Product Designer",
+    "category": "design",
+    "location": "Remote",
+    "locationType": "remote",
+    "region": "global",
+    "description": "Senior design role with focus on product design. Experience with HTML/CSS (Tailwind) is valuable. Help shape the user experience for a large community platform.",
+    "salary": "$105,000 - $180,000 USD",
+    "url": "https://fetlife.com/jobs"
+  },
+  {
+    "id": 3,
+    "company": "FetLife",
+    "title": "Product Manager (Events)",
+    "category": "product",
+    "location": "Remote",
+    "locationType": "remote",
+    "region": "global",
+    "description": "Product Manager focused on Events feature development. Drive product strategy and work with cross-functional teams to deliver impactful features.",
+    "salary": "$65,000 - $145,000 USD",
+    "url": "https://fetlife.com/jobs"
+  },
+  {
+    "id": 4,
+    "company": "CrazyGames",
+    "title": "Product Manager - Game Experience",
+    "category": "product",
+    "location": "Remote (Europe)",
+    "locationType": "remote",
+    "region": "europe",
+    "description": "Product Manager role focused on game experience for a platform serving 50 million people per month. Shape the future of browser gaming.",
+    "salary": null,
+    "url": "https://crazygames.com/jobs"
+  },
+  {
+    "id": 5,
+    "company": "CrazyGames",
+    "title": "Product Manager - Monetization",
+    "category": "product",
+    "location": "Remote (Europe)",
+    "locationType": "remote",
+    "region": "europe",
+    "description": "Product Manager focused on monetization strategy for gaming platform. Drive revenue growth while maintaining user experience.",
+    "salary": null,
+    "url": "https://crazygames.com/jobs"
+  },
+  {
+    "id": 6,
+    "company": "RepSpark",
+    "title": "Product Manager - Integrations",
+    "category": "product",
+    "location": "Remote (US)",
+    "locationType": "remote",
+    "region": "us",
+    "description": "Product Manager to own ERP connector roadmap for wholesale e-commerce platform. Drive integration strategy and partnerships.",
+    "salary": "Estimated $80,000 - $130,000",
+    "url": "https://repspark.com/jobs"
+  },
+  {
+    "id": 7,
+    "company": "CrazyGames",
+    "title": "Data Analyst",
+    "category": "data",
+    "location": "Remote (Europe)",
+    "locationType": "remote",
+    "region": "europe",
+    "description": "Data Analyst role for gaming analytics. Work with massive scale data from 50 million monthly users. Drive insights that shape product decisions.",
+    "salary": null,
+    "url": "https://crazygames.com/jobs"
+  },
+  {
+    "id": 8,
+    "company": "OpenRent",
+    "title": "Senior UX Designer/Developer",
+    "category": "design",
+    "location": "London (Hybrid + Remote)",
+    "locationType": "hybrid",
+    "region": "europe",
+    "description": "Senior UX role for property rental platform handling £50 billion worth of transactions. Hybrid work model with remote flexibility.",
+    "salary": "$75,000 - $110,000+",
+    "url": "https://openrent.com/jobs"
+  },
+  {
+    "id": 9,
+    "company": "PhysicianX",
+    "title": "Head of Product",
+    "category": "product",
+    "location": "Remote / Buffalo, NY",
+    "locationType": "remote",
+    "region": "us",
+    "description": "Head of Product for physician career platform. Lead product strategy and team. Work with React, Next.js, and LLM technologies to transform healthcare careers.",
+    "salary": "$160,000 - $250,000 + equity",
+    "url": "https://physicianx.com/jobs"
+  }
+]
