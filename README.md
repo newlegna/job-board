@@ -2,6 +2,8 @@
 
 A modern web application showcasing design and go-to-market roles from the Hacker News "Who's Hiring" thread, connected to a SQLite database with a REST API backend.
 
+**🚀 Ready to deploy on Vercel!** See [DEPLOYMENT.md](DEPLOYMENT.md) for deployment instructions.
+
 ## Features
 
 - **Database-Powered**: SQLite database with 20+ curated job listings
@@ -41,12 +43,20 @@ The board includes the following types of roles (engineering roles excluded):
 job-board/
 ├── index.html          # Frontend HTML structure
 ├── styles.css          # CSS styling and layout
-├── script.js           # Frontend JavaScript (API client)
-├── api_server.py       # Flask REST API server
-├── init_database.py    # Database initialization script
-├── jobs.db             # SQLite database (created on init)
-├── requirements.txt    # Python dependencies
-└── README.md           # This file
+├── script.js           # Frontend JavaScript (auto-detects API URL)
+├── vercel.json         # Vercel deployment configuration
+├── api/                # Serverless API functions (for Vercel)
+│   ├── __init__.py     # Python package marker
+│   ├── data.py         # Job data (embedded for serverless)
+│   ├── jobs.py         # GET /api/jobs endpoint
+│   ├── stats.py        # GET /api/stats endpoint
+│   └── health.py       # GET /api/health endpoint
+├── api_server.py       # Flask REST API server (local development)
+├── init_database.py    # Database initialization script (local)
+├── jobs.db             # SQLite database (local only, gitignored)
+├── requirements.txt    # Python dependencies (for local dev)
+├── README.md           # This file
+└── DEPLOYMENT.md       # Vercel deployment guide
 ```
 
 ## Setup and Installation
@@ -84,6 +94,32 @@ python3 -m http.server 8000
 # Option 2: Using any other web server
 # Then visit http://localhost:8000
 ```
+
+## Deployment
+
+### Deploy to Vercel (Recommended)
+
+This project is ready to deploy to Vercel with zero configuration:
+
+1. Push your code to GitHub
+2. Import the repository in [Vercel Dashboard](https://vercel.com/dashboard)
+3. Deploy with one click
+
+The project includes:
+- Serverless API functions in `/api/`
+- Automatic environment detection in frontend
+- CORS-enabled endpoints
+- Static asset optimization
+
+**📖 Full deployment guide: [DEPLOYMENT.md](DEPLOYMENT.md)**
+
+### Deploy to Other Platforms
+
+The application can also be deployed to:
+- **Netlify**: Use Netlify Functions for the API
+- **Railway**: Deploy the Flask backend
+- **Heroku**: Use the Flask app with Gunicorn
+- **AWS**: S3 + Lambda + API Gateway
 
 ## API Endpoints
 
