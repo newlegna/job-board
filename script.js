@@ -2,6 +2,9 @@
 let allJobs = [];
 let filteredJobs = [];
 
+// API configuration
+const API_BASE_URL = 'http://localhost:5000/api';
+
 // DOM elements
 const jobListingsContainer = document.getElementById('jobListings');
 const jobCountElement = document.getElementById('jobCount');
@@ -11,14 +14,22 @@ const locationFilter = document.getElementById('locationFilter');
 // Load jobs on page load
 async function loadJobs() {
     try {
-        const response = await fetch('jobs.json');
+        const response = await fetch(`${API_BASE_URL}/jobs`);
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
         allJobs = await response.json();
         filteredJobs = allJobs;
         renderJobs();
         updateJobCount();
     } catch (error) {
         console.error('Error loading jobs:', error);
-        jobListingsContainer.innerHTML = '<div class="no-results">Error loading jobs. Please try again later.</div>';
+        jobListingsContainer.innerHTML = `
+            <div class="no-results">
+                <p>Error loading jobs from database.</p>
+                <p>Make sure the API server is running: <code>python3 api_server.py</code></p>
+            </div>
+        `;
     }
 }
 

@@ -180,6 +180,21 @@ header h1 {
     color: #059669;
 }
 
+.tag.role-marketing {
+    background: #fce7f3;
+    color: #db2777;
+}
+
+.tag.role-sales {
+    background: #fef9c3;
+    color: #ca8a04;
+}
+
+.tag.role-operations {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
 .tag.location {
     background: #fef3c7;
     color: #d97706;
